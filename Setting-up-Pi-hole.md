@@ -1,7 +1,7 @@
 ## Setup after installing Speedify or setting up a WAN  
 Navigate to Services->Pi-hole, set a WebUI password, click 'Trigger Install/Update' and then 'View log' tab:  
     
-<img src="https://user-images.githubusercontent.com/96490382/156563433-652a8511-90eb-4551-81c2-a258e7168d63.png" width="800"/>  
+<img src="https://github.com/TalalMash/smoothwan-feeds/raw/main/luci-app-piholeconf/root/www/luci-static/resources/view/piholeconf/1.png" width="800"/>  
   
 Installation takes approximately ~3-5 minutes, manually refresh the page to update log contents.  
 Bottom of the log output after succesful installation should show installation status of the individual components:  
