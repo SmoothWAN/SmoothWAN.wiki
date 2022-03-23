@@ -7,7 +7,7 @@ Pluggable I2C 128x64 pixel OLED module<br>
 Plug to the first left side of the pins as the picture above.<br>
 ![image](https://user-images.githubusercontent.com/96490382/159758512-f56e7bcc-47de-44a9-9e95-ad58ebd5887a.png)<br>
 Transparent case<br>
-## Notes:
+## Notes
 Stats are displayed only when Speedify is installed and running.<br>
 Preview after installation and power up:<br>
 <img src="https://user-images.githubusercontent.com/96490382/159760745-5ab94ec4-1ae8-4f66-bc5c-938e9d871dc6.gif" height=400><br>
