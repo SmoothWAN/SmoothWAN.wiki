@@ -14,4 +14,5 @@ Preview after installation and power up:<br>
 ## Advanced
 You can customize the display and modify battery parameters at /etc/ssd/config.json<br>
 Refer to https://github.com/talalmash/SSD1306_OLED_json/<br>
+For PC/x86, and other boards, use the second I2C port and use wires (non-pluggable), you can change the i2c port and address in config.json if only one port is available.
 
