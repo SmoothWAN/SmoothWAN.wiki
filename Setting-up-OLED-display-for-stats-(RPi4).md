@@ -1,5 +1,6 @@
-## Legend Diagram
+## Reference Diagram
 <img src="https://user-images.githubusercontent.com/96490382/159758215-0ab75c25-10ed-4628-b1fa-7341327f053f.png" height=400><br>
+Note that Speedify pauses stats on no network activity to save data.
 ## Recommended hardware
 ![oled1](https://user-images.githubusercontent.com/96490382/159758422-d94381b5-4d25-40ea-a96c-b74e941d89db.PNG)<br>
 Pluggable I2C 128x64 pixel OLED module<br>
