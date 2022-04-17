@@ -1,5 +1,5 @@
 ### Tutorials
-[USB Wi-Fi Adapters in Client Mode](https://github.com/TalalMash/SmoothWAN/wiki/USB-Wi-Fi-Adapters-in-Client-Mode)  
+[USB Wi-Fi Adapters in Client Mode](https://github.com/TalalMash/SmoothWAN/wiki/USB-WiFi-Adapters-in-Client-Mode)  
 
 **Extras:**  
 
