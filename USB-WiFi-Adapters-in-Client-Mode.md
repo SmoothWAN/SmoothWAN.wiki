@@ -2,8 +2,8 @@
 - AR9271
 
   
-Realtek, new Qualcomm Atheros (not to be confused with old Atheros), and Ralink are not reliable on Linux without custom firmware.  
-Atheros based AHB/PCI-e/USB are supported.
+Realtek, new Qualcomm Atheros (not to be confused with old Atheros), and Ralink are not reliable on Linux without custom drivers.  
+Only Atheros `ath9k`, `ath9k_htc`, `ath10k`based AHB/PCI-e/USB are supported.
 Relevant details on this topic:
 https://wireless.wiki.kernel.org/en/users/wi-fi-alliance-certification  
 Wireless repeaters with ethernet sockets work in bridge mode (3-ADDR ARP spoofing), disable/hide repeater SSID and use as a client as a decent alternative for AC/AX requirments/speeds and better range.
