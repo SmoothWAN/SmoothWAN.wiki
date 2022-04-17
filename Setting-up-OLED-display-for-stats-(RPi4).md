@@ -18,3 +18,23 @@ You can customize the display and modify battery parameters at /etc/ssd/config.j
 Refer to https://github.com/talalmash/SSD1306_OLED_json/<br>
 For PC/x86, and other boards, use the second I2C port and use wires (non-pluggable), you can change the i2c port and address in config.json if only one port is available.
 
+<details><summary><strong>Custom /etc/ssd/bat.sh scripts  </strong></summary>  
+
+INA219:
+```
+#!/bin/sh
+
+if [[ $(cat /sys/bus/i2c/devices/1-0042/hwmon/hwmon1/curr1_input | cut -b 1) != "-" ]]; then
+        echo "CHG"
+else
+        VC=$(cat /sys/bus/i2c/devices/1-0042/hwmon/hwmon1/in1_input)
+        if [[ $VC -le 8000 ]]; then
+                echo "scale=2; ($VC - 6000) / 2400 * 100" | bc | sed 's!\.0*$!!' | tr -d '\n'
+        echo -n "%"
+        else
+                echo -n "100"
+        fi
+fi
+```
+  
+</details>
