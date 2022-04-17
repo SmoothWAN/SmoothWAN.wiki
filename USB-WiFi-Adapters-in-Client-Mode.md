@@ -1,6 +1,7 @@
 ## Supported models
 - AR9271
-
+  - ALFA AWUS036NHA (beware of counterfeits)
+  - All generics
   
 Realtek, new Qualcomm Atheros (not to be confused with old Atheros), and Ralink are not reliable on Linux without custom drivers.  
 Only Atheros `ath9k`,`ath9k_htc`,`ath10k` based AHB/PCI-e/USB are supported.  
