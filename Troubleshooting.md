@@ -1,6 +1,8 @@
 ## Common issues
 ### 1. Malfunctioning Speedify Web UI after upgrade.
 Clear browser cache after upgrading Speedify. Not required in v1.0.
+Also needed if you are running an always-on display/tablet with Speedify UI.
+Not clearing/refreshing may disrupt Speedify operation whenever the Web UI is running.
 
 ### 2. Raspberry Pi 4: Restarting on large downloads or livestream test
 Indicates poor power supply, use the official RPi power supply or a 5.3V adapter and a USB-PD Type-C cable.
