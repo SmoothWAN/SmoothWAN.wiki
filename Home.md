@@ -4,8 +4,9 @@
 
 **Extras:**  
 
-[Setting up OLED display info](https://github.com/TalalMash/SmoothWAN/wiki/Setting-up-OLED-display-for-stats-(RPi4))  
-[Setting up Pi-hole](https://github.com/TalalMash/SmoothWAN/wiki/Setting-up-Pi-hole)  
-[Setting up Tailscale](https://github.com/TalalMash/SmoothWAN/wiki/Setting-up-Tailscale)  
+[Set up OLED display info](https://github.com/TalalMash/SmoothWAN/wiki/Setting-up-OLED-display-for-stats-(RPi4))  
+[Set up Pi-hole](https://github.com/TalalMash/SmoothWAN/wiki/Setting-up-Pi-hole)  
+[Set up Tailscale](https://github.com/TalalMash/SmoothWAN/wiki/Setting-up-Tailscale)  
+[Tips](https://github.com/TalalMash/SmoothWAN/wiki/Tips)
 ### Building
 [Development notes](https://github.com/TalalMash/SmoothWAN/wiki/Development-Notes)  
