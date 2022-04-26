@@ -17,3 +17,4 @@ You can now visit Pi-hole admin page by the following address: http://172.17.17.
 * Reconnect every device on the network that is connected to SmoothWAN to update the DNS settings.  
 * Updating Pi-hole is done by simply clicking "Trigger Install/Update", no further actions are needed.  
 * Ad-blocking is automatically enabled, you can skip configuring Pi-hole or visitng the admin page.
+* More [tips](https://github.com/TalalMash/SmoothWAN/wiki/Tips)
