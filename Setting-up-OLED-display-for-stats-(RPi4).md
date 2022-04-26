@@ -1,4 +1,5 @@
 ## Reference Diagram
+Setup is plug and play, no configuration is needed.
 <img src="https://user-images.githubusercontent.com/96490382/159758215-0ab75c25-10ed-4628-b1fa-7341327f053f.png" height=400><br>
 Note that Speedify pauses stats on no network activity to save data.
 Display output is enabled after Speedify is running.
