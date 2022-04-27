@@ -1,6 +1,6 @@
 ## Common issues
 ### 1. Malfunctioning Speedify Web UI after upgrade.
-Clear browser cache after upgrading Speedify. Not required in v1.0.  
+Clear browser cache after upgrading Speedify. **No longer required in version 0.99.6 and higher**.  
 Also needed if you are running an always-on display/tablet with Speedify UI.  
 Not clearing/refreshing may disrupt Speedify operation whenever the Web UI is running.  
 
