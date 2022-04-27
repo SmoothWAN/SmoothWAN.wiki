@@ -20,10 +20,18 @@ Display output is enabled after Speedify is running.
 * Refer to https://github.com/talalmash/SSD1306_OLED_json/<br>
 * For modular PC/x86, and other boards, use the second I2C port and use wires (non-pluggable), you can change the i2c port and address in config.json if only one port is available.
 
-<details><summary><strong>Custom /etc/ssd/bat.sh battery scripts  </strong></summary>  
+<details><summary><strong>Custom battery scripts  </strong></summary>  
 
-Pi UPS INA219:
-![image](https://user-images.githubusercontent.com/96490382/165628877-c3d9d892-5ed4-47e6-b535-68ffdf3c56e2.png)  
+Pi UPS INA219:  
+![image](https://user-images.githubusercontent.com/96490382/165628877-c3d9d892-5ed4-47e6-b535-68ffdf3c56e2.png)   
+/etc/rc.local (append before exit 0)   
+
+```
+modprobe ina2xx
+echo 'ina219 0x42' > /sys/bus/i2c/devices/i2c-1/new_device
+```
+
+/etc/ssd/bat.sh
 
 ```
 #!/bin/sh
