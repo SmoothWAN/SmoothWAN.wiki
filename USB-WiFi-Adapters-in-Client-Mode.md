@@ -1,14 +1,13 @@
 ## Supported models
-- AR9271
+- [AR9271](https://deviwiki.com/wiki/Atheros_AR9271#Table_of_Systems), tested models:
   - ALFA AWUS036NHA (beware of counterfeits)
-  - All generics
   
 Realtek, new Qualcomm Atheros (not to be confused with old Atheros), and Ralink are not reliable on Linux without custom drivers.  
 Only Atheros `ath9k`,`ath9k_htc`,`ath10k` based AHB/PCI-e/USB are supported.  
 Relevant details on this topic:
 https://wireless.wiki.kernel.org/en/users/wi-fi-alliance-certification  
 
-As a better alternative, wireless repeaters with ethernet sockets work well in bridge mode (automatically set, no configuration), then hide repeater and change SSID to use as a client. This solution is a decent alternative for stability, Wi-Fi 6 support, higher speeds and better range.
+As a better alternative, wireless repeaters with ethernet sockets work well in bridge mode (automatically set, no configuration), optionally hide the repeater SSID. This solution is a decent alternative for stability, Wi-Fi 6 support, higher speeds and better range.
 
 ## Setup
 - Plug in the dongle to a USB port that will remian fixed, changing ports requires reconfiguration
