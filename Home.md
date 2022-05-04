@@ -1,5 +1,6 @@
 ### Tutorials
 [Troubleshooting](https://github.com/TalalMash/SmoothWAN/wiki/Troubleshooting)  
+[Tested Hardware](https://github.com/TalalMash/SmoothWAN/wiki/Tested-Hardware)
 [USB Wi-Fi Adapters in Client Mode](https://github.com/TalalMash/SmoothWAN/wiki/USB-WiFi-Adapters-in-Client-Mode)  
 
 **Extras:**  
