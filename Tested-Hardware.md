@@ -1,0 +1,22 @@
+_Note: Submit a PR or issue to add fully tested hardware for 1 month or more followed by youruser name._
+
+### USB Ethernet Adapter
+* Kensington K33981WW
+* StarTech USB31000SA
+
+### Power Supply
+* Samsung Type-C chargers (most models no-load = 5.2V)
+* Official Raspberry Pi 4 USB-C Power Supply
+* QwikFone QC3.0 Car charger
+
+### Network Switch
+* Managed TP-LINK TL-SG108E
+* Unmanaged NETGEAR GS108UK
+* Unmanaged TOTOLINK S808G (budget)
+ 
+### SD card
+* SanDisk Ultra SDSQUNS-032G-GN3MN 32GB
+* SanDisk Industrial MLC MicroSD SDHC UHS-I Class 10
+* SanDisk 32GB High Endurance Video
+
+[USB Wi-Fi NICs](https://github.com/TalalMash/SmoothWAN/wiki/USB-WiFi-Adapters-in-Client-Mode)
