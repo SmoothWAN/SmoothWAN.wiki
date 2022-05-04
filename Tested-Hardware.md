@@ -2,7 +2,7 @@ _Note: Submit a PR or issue to add fully tested hardware for 1 month or more fol
 
 ### USB Ethernet Adapter
 * Kensington K33981WW
-* StarTech USB31000SA
+* StarTech USB31000SA (higher PPS, better VLAN)
 
 ### Power Supply
 * Samsung Type-C chargers (most models no-load = 5.2V)
