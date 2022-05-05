@@ -1,5 +1,11 @@
 _Note: Submit a PR or discussion post to add fully tested hardware for 1 month or more followed by your username._
 
+## Notes:
+* iOS 13+ tethering is not supported officially since it is unreliable:
+  * Need to tap "Trust" on every power up with `usbmuxd` unlike iTunes
+  * If cellular signal is weak, tethering will automatically disconnect requiring physical reconnection to continue tethering.
+
+
 ### USB Ethernet Adapter
 * Kensington K33981WW (AX88179 chipset: higher PPS, better VLAN)
 * StarTech USB31000SA 
