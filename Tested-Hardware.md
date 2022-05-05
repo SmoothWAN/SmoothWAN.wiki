@@ -1,11 +1,5 @@
 _Note: Submit a PR or discussion post to add fully tested hardware for 1 month or more followed by your username._
 
-## Notes:
-* iOS 13+ USB tethering is not supported officially since it is unreliable:
-  * Need to tap "Trust" on every power up with `usbmuxd` unlike iTunes
-  * If cellular signal is weak, tethering will automatically disconnect requiring physical reconnection to continue tethering.
-  * Partial workarounds: https://openwrt.org/docs/guide-user/network/wan/smartphone.usb.tethering#extras
-
 ### USB Ethernet Adapter
 * Kensington K33981WW (AX88179 chipset: higher PPS, better VLAN)
 * StarTech USB31000SA 
@@ -25,4 +19,10 @@ _Note: Submit a PR or discussion post to add fully tested hardware for 1 month o
 * SanDisk Industrial MLC MicroSD SDHC UHS-I Class 10
 * SanDisk 32GB High Endurance Video
 
-[USB Wi-Fi NICs](https://github.com/TalalMash/SmoothWAN/wiki/USB-WiFi-Adapters-in-Client-Mode)
+## Notes:
+* iOS 13+ USB tethering is not officially supported since it is unreliable:
+  * Need to tap "Trust" on every power up with `usbmuxd` unlike iTunes
+  * If cellular signal is weak, tethering will automatically disconnect requiring physical reconnection to continue tethering.
+  * Partial workarounds: https://openwrt.org/docs/guide-user/network/wan/smartphone.usb.tethering#extras  
+
+* [USB Wi-Fi NICs](https://github.com/TalalMash/SmoothWAN/wiki/USB-WiFi-Adapters-in-Client-Mode)
