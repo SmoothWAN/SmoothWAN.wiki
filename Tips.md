@@ -6,7 +6,7 @@ Network -> Interfaces -> Add new interface
 <img src="https://user-images.githubusercontent.com/96490382/166711876-88b897a8-4439-4c77-b3eb-0b333be3a869.png" width=500 />  
 Set Firewall zone to RED, and gateway metric to 10 or more.
 
-### 2. Reduce bufferbloat (less bandwidth gain)
+### 2. Reduce bufferbloat - Gaming (less bandwidth gain)
 Only have one "Primary" connection set, preferably for landline or lowest latency, others as "Secondary".    
 Set transport mode to UDP, and rate limit each to 70% of max speed.
 Ping (ICMP) is not a good measure, in "Streaming mode" detected flows are optimized and use a different path (redundant - low buffer).  
