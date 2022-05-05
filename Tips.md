@@ -4,6 +4,7 @@ Network -> Interfaces -> Devices -> Add device configuration
 <img src="https://user-images.githubusercontent.com/96490382/166711545-70232fd3-dc40-4f06-9a05-4d6fb6697d89.png" width=500 />  
 Network -> Interfaces -> Add new interface   
 <img src="https://user-images.githubusercontent.com/96490382/166711876-88b897a8-4439-4c77-b3eb-0b333be3a869.png" width=500 />  
+Set Firewall zone to RED, and gateway metric to 10 or more.
 
 ### 2. Reduce bufferbloat
 Only have one "Primary" connection set, preferably for landline or lowest latency, others as "Secondary".    
