@@ -1,4 +1,4 @@
-_Note: Submit a PR or issue to add fully tested hardware for 1 month or more followed by youruser name._
+_Note: Submit a PR or discussion post to add fully tested hardware for 1 month or more followed by your username._
 
 ### USB Ethernet Adapter
 * Kensington K33981WW
