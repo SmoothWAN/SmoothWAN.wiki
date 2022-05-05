@@ -7,8 +7,8 @@ Network -> Interfaces -> Add new interface
 Set Firewall zone to RED, and gateway metric to 10 or more.
 
 ### 2. Reduce bufferbloat - Gaming (less bandwidth gain)
-Only have one "Primary" connection set, preferably for landline or lowest latency, others as "Secondary".    
-Set transport mode to UDP, and rate limit each to 70% of max speed.
+* Set one WAN as "Primary", preferably the landline or the lowest latency, others as "Secondary".    
+* Set transport mode to UDP, and rate limit each to 70% of max speed.  
 Ping (ICMP) is not a good measure, in "Streaming mode" detected flows are optimized and use a different path (redundant - low buffer).  
 ### 2. Pi-hole local DNS name resolution
 To use DNS names such as Laptop.lan on LAN network, go to Settings -> DNS -> Tick Use conditional forwarding:
