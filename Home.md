@@ -9,5 +9,7 @@
 [Set up Pi-hole](https://github.com/TalalMash/SmoothWAN/wiki/Setting-up-Pi-hole)  
 [Set up Tailscale](https://github.com/TalalMash/SmoothWAN/wiki/Setting-up-Tailscale)  
 [Tips](https://github.com/TalalMash/SmoothWAN/wiki/Tips)
-### Building
-[Development notes](https://github.com/TalalMash/SmoothWAN/wiki/Development-Notes)  
+### Development
+[Upcoming features](https://github.com/TalalMash/SmoothWAN/projects/1)   
+[Development notes](https://github.com/TalalMash/SmoothWAN/wiki/Development-Notes) 
+
