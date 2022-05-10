@@ -1,6 +1,6 @@
 ## Common issues
-### 1.Speedify did not detect internet/WAN not visible
-Interfaces that start with "br-" prefix are ignored
+### 1. Speedify did not detect internet/WAN not visible
+An interface name that starts with "br-" prefix is ignored.
 ### 2. Malfunctioning Speedify Web UI after upgrade.
 Clear browser cache after upgrading Speedify. **No longer required in version 0.99.6 and higher**.  
 Also needed if you are running an always-on display/tablet with Speedify UI.  
