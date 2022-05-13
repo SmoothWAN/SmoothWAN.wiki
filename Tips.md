@@ -10,6 +10,8 @@ Set Firewall zone to RED, and gateway metric to 10 or more.
 * Set one WAN as "Primary", preferably the landline or the lowest latency, others as "Secondary".    
 * Set transport mode to UDP, and rate limit each to 70% of max speed.  
 Ping (ICMP) is not a good measure, in "Streaming mode" detected flows are optimized and use a different path (redundant - low buffer).  
-### 2. Pi-hole local DNS name resolution
+### 3. Pi-hole local DNS name resolution
 To use DNS names such as Laptop.lan on LAN network, go to Settings -> DNS -> Tick Use conditional forwarding:
 <img src="https://user-images.githubusercontent.com/96490382/165377711-97d13549-2cb5-4e9e-879a-54bd614f8ecd.png" width=700 />
+### 4. Hide interface from Speedify
+Rename interface to start with "br-"
