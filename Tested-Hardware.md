@@ -4,6 +4,10 @@ _Note: Submit a PR or discussion post to add fully tested hardware for 1 month o
 * Kensington K33981WW (AX88179 chipset: higher PPS, better VLAN)
 * StarTech USB31000SA 
 
+### Mobile Hotspot
+* Verizon 8800L by @chalk4#0933
+* AT&T Nighthawk M6 Pro by @chalk4#0933
+
 ### Power Supply
 * Samsung Type-C chargers (most models no-load = 5.2V)
 * Official Raspberry Pi 4 USB-C Power Supply
