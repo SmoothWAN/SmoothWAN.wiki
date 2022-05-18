@@ -3,9 +3,11 @@ _Note: Submit a PR or discussion post to add fully tested hardware for 1 month o
 ### USB Ethernet Adapter
 * Kensington K33981WW
 
-**Tips:**
-* Avoid TP-Link and U-Green ASIX
-* Use brand name Realtek-based chipset only
+**Not recommended:**
+* TP-Link and U-Green ASIX-based chipset
+* Non-brand name Realtek-based chipset 
+* Flat cable type and/or cable length >15cm
+* Usage behind a hub/extension, built-in hub-ethernet combos are OK
 
 ### Mobile Hotspot
 * Verizon 8800L by @chalk4#0933
