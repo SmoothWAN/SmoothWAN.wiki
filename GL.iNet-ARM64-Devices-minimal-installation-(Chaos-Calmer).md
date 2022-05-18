@@ -14,5 +14,5 @@
 7. Install Speedify by issuing: `sh /usr/lib/speedifyconf/run.sh update`
 8. Ignore "not found" errors and run `reboot`
 9. Add more WANs: use Network->Switch, and set different tags per each port for each WAN.
-10. "Add new interface" in Netowkr->Interfaces, and choose the new tagged interfaces.
+10. "Add new interface" in Network->Interfaces, and choose the new tagged interfaces.
 11. Done.
