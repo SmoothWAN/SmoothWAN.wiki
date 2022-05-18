@@ -1,5 +1,6 @@
 ### Notes
 * Existing installation setup is preferred over flashing official OpenWRT due to the better performing proprietary Wi-Fi drivers in Gi.Net firmware.
+* Install LuCI from administration page before proceeding.
 ### Tested devices
 * Beryl-W (in-progress)
 * Flint (in-progress)
