@@ -11,5 +11,7 @@
 [Tips](https://github.com/TalalMash/SmoothWAN/wiki/Tips)
 ### Development
 [Upcoming features](https://github.com/TalalMash/SmoothWAN/projects/1)   
-[Development notes](https://github.com/TalalMash/SmoothWAN/wiki/Development-Notes) 
+[Development notes](https://github.com/TalalMash/SmoothWAN/wiki/Development-Notes)   
+[GL.iNet devices](https://github.com/TalalMash/SmoothWAN/wiki/GL.iNet-ARM64-Devices-minimal-installation-(Chaos-Calmer))  
+[Online existing installation (minimal)](https://github.com/TalalMash/SmoothWAN/wiki/Other-custom-OpenWRT-based-distros)
 
