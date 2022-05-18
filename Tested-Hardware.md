@@ -3,6 +3,10 @@ _Note: Submit a PR or discussion post to add fully tested hardware for 1 month o
 ### USB Ethernet Adapter
 * Kensington K33981WW
 
+**Tips:**
+* Avoid TP-Link and U-Green ASIX
+* Use brand name Realtek-based chipset only
+
 ### Mobile Hotspot
 * Verizon 8800L by @chalk4#0933
 * AT&T Nighthawk M6 Pro by @chalk4#0933
