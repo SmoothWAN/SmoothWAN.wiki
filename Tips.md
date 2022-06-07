@@ -15,3 +15,5 @@ To use DNS names such as Laptop.lan on LAN network, go to Settings -> DNS -> Tic
 <img src="https://user-images.githubusercontent.com/96490382/165377711-97d13549-2cb5-4e9e-879a-54bd614f8ecd.png" width=700 />
 ### 4. Hide interface from Speedify
 Rename interface to start with "br-"
+### 5. Check downloaded image integrity
+You can use https://emn178.github.io/online-tools/sha256_checksum.html to check the file for errors, the calculated sum is in `sha256.*` file in the Releases section.
