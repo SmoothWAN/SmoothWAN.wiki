@@ -4,7 +4,7 @@
 3. `gunzip -c SmoothWAN-_**{LatestVersion}**_-RaspberryPi4-SDcard.img.gz | dd iflag=fullblock bs=4M | sudo dd of=/dev/DISKNAME bs=4M status=progress iflag=fullblock oflag=direct conv=fsync` replace `DISKNAME` with the previous result root branch name e.g sda/mmcblk0 instead of sda1/mmcblk0p1.
 4. `sync` then remove the card.
 5. Continue the basic tutorial found in project's main page.
-### **_Windows/MacOS_**
+### **_Windows/MacOS/Linux_**
 1. Download the file "SmoothWAN-_**{LatestVersion}**_-RaspberryPi4-SDcard.img.gz" from [Releases](https://github.com/TalalMash/SmoothWAN/releases). <br>
 2. Download and install balenaEtcher from <a target="_blank" rel="noopener noreferrer" href="https://www.balena.io/etcher/">balena.io</a> <br>
 3. Insert the microSD card using a reader to your computer. <br>
