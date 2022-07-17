@@ -1,10 +1,10 @@
 ### Tutorials
-[Troubleshooting](https://github.com/TalalMash/SmoothWAN/wiki/Troubleshooting)  
-[Tested Hardware](https://github.com/TalalMash/SmoothWAN/wiki/Tested-Hardware)  
+[Raspberry Pi 4 SDcard preperation](https://github.com/TalalMash/SmoothWAN/wiki/Prepare-the-SD-card-for-the-Raspberry-Pi-4---Pi-400)  
 [USB Wi-Fi Adapters in Client Mode](https://github.com/TalalMash/SmoothWAN/wiki/USB-WiFi-Adapters-in-Client-Mode)  
+[Troubleshooting](https://github.com/TalalMash/SmoothWAN/wiki/Troubleshooting)  
 
 **Extras:**  
-
+[Tested Hardware](https://github.com/TalalMash/SmoothWAN/wiki/Tested-Hardware)  
 [Set up OLED display info](https://github.com/TalalMash/SmoothWAN/wiki/Setting-up-OLED-display-for-stats-(RPi4))  
 [Set up Pi-hole](https://github.com/TalalMash/SmoothWAN/wiki/Setting-up-Pi-hole)  
 [Set up Tailscale](https://github.com/TalalMash/SmoothWAN/wiki/Setting-up-Tailscale)  
