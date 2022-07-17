@@ -1,6 +1,6 @@
 ### _**Linux-based Advanced**_
 1. `lsblk` to identify the SD-card/reader **DISKNAME**
-2. `gunzip SmoothWAN-_**{LatestVersion}**_-RaspberryPi4-SDcard.img.gz && dd if=smoothwan-*-bcm27xx-bcm2711-rpi-4-ext4-factory.img of=/dev/DISKNAME bs=1M` replace `DISKNAME` with the previous result.
+2. `gunzip -c SmoothWAN-_**{LatestVersion}**_-RaspberryPi4-SDcard.img.gz | dd iflag=fullblock bs=4M | sudo dd of=/dev/DISKNAME bs=4M status=progress iflag=fullblock oflag=direct conv=fsync` replace `DISKNAME` with the previous result root branch name e.g sda/mmcblk0 instead of sda1/mmcblk0p1.
 3. `sync` then remove the card.
 4. Continue the basic tutorial in project's main page.
 ### **_Windows/MacOS_**
