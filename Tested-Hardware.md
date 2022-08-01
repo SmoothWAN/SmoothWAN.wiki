@@ -7,7 +7,7 @@ _Note: Submit a PR or discussion post to add fully tested hardware for 1 month o
 * TP-Link and U-Green ASIX-based chipset
 * Non-brand name Realtek-based chipset 
 * Flat cable type and/or cable length >15cm
-* Usage behind a hub/extension, built-in hub-ethernet combos are OK
+* Using USB 2.0 hubs
 
 ### Mobile Hotspot
 * Verizon 8800L by @chalk4#0933
