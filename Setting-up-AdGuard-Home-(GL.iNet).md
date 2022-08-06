@@ -6,5 +6,5 @@
 5. Go to `Settings -> DNS Settings`, replace Upstream servers with `10.202.0.1` and `8.8.8.8` with a new line in-between.
 6. Login to SmoothWAN WebUI, go to `Network -> DHCP and DNS`
 7. Edit `DNS Forwardings:`, enter `127.0.0.1#3001`, click `+`
-8. Click `Save & Apply`, reconnect all devices or power cycle
+8. Click `Save & Apply`, restart SmoothWAN
 9. Done! Manage AdGuard Home at `http://172.17.17.2:3000`
