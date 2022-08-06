@@ -6,6 +6,7 @@
 **Extras:**  
 [Tested Hardware](https://github.com/TalalMash/SmoothWAN/wiki/Tested-Hardware)  
 [Set up OLED display info](https://github.com/TalalMash/SmoothWAN/wiki/Setting-up-OLED-display-for-stats-(RPi4))  
+[Set up AdGuard Home](https://github.com/TalalMash/SmoothWAN/wiki/Setting-up-AdGuard-Home-(GL.iNet))    
 [Set up Pi-hole](https://github.com/TalalMash/SmoothWAN/wiki/Setting-up-Pi-hole)  
 [Set up Tailscale](https://github.com/TalalMash/SmoothWAN/wiki/Setting-up-Tailscale)  
 [Tips](https://github.com/TalalMash/SmoothWAN/wiki/Tips)
