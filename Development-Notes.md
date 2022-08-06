@@ -9,7 +9,7 @@ _**Quick build:**_
 ***
 
 
-* `glibc` is included from Debian Buster since Speedify does not provide `musl` builds. Lib included: `libc6_2.31-13+deb11u2`. Concerning security with the bundled binaries, you can compare the checksum of the included binaries by extracting the Debian package.
+* `glibc` is included from Debian Buster since Speedify does not provide `musl` builds. Lib included: `libc6_2.31-13+deb11u2`, `libgcc1_8.3.0-6_armhf` for armv7. Concerning security with the bundled binaries, you can compare the checksum of the included binaries by extracting the Debian package.
 * Bundled "ssd" binary (SSD1306 OLED support) is built from https://github.com/TalalMash/SSD1306_OLED_json with Dockerfile (x86:buster,arm64-qemu:focal), e.g:  
 `docker build -t ssd .`  
 `docker run -d -t ssd`
