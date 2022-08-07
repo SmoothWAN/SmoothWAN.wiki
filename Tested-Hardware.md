@@ -29,7 +29,7 @@ _Note: Submit a PR or discussion post to add fully tested hardware for 1 month o
 * SanDisk 32GB High Endurance Video
 
 ## Notes:
-* Android USB tethering is limited to ~150-250 Mbit due to networking emulation.
+* Android USB tethering is limited to ~150-250 Mbit due to networking emulation and adds 20% of CPU load. 
 * iOS 13+ USB tethering is not officially supported since it is unreliable:
   * Need to tap "Trust" on every power up with `usbmuxd` unlike iTunes
   * If cellular signal is weak, tethering will automatically disconnect requiring physical reconnection to continue tethering.
