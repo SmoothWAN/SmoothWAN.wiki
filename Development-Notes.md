@@ -5,8 +5,8 @@ _**Quick build:**_
 - Run "sh build.sh"
 - Images will be located in bin/
 - Note: 
- 1- For compiling SmoothWAN packages, compile smoothwan-feeds with OpenWRT build system. Pre-compiled packages are included for easy customization, quick builds and imagebuilder-only setup.
- 2- GL.iNet builds are full-builds and require comprehensive setup.
+ 1- For compiling SmoothWAN packages, compile smoothwan-feeds with OpenWRT build system. Pre-compiled packages are included for easy customization, quick builds and imagebuilder-only setup.  
+ 2- GL.iNet builds are full-builds and require comprehensive setup. More at: https://github.com/gl-inet/gl-infra-builder
 
 
 ***
