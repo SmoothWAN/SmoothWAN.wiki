@@ -3,7 +3,7 @@
 An interface name that starts with "br-" prefix is ignored.
 
 ### 2. Speedify bypass (domain based) not working with PPPoE interfaces
-Speedify seems to use the gateway of each WAN as the DNS resolve for bypass, this issue is common with PPPoE and providers offering alternate DNS servers
+Speedify seems to use the gateway of each WAN as the DNS resolve for bypass, this issue is common with PPPoE and providers offering alternate DNS servers   
 No workarounds yet.
 
 ### 3. Speedify installer issues
