@@ -2,7 +2,7 @@
 ### 1. Speedify did not detect internet/WAN not visible
 An interface name that starts with "br-" prefix is ignored.
 
-### 2. Speedify bypass (& domains) not working with PPPoE interface
+### 2. Speedify bypass (domain based) not working with PPPoE interfaces
 Speedify seems to use the gateway of each WAN as the DNS resolve for bypass, this issue is common with PPPoE and providers offering alternate DNS servers
 No workarounds yet.
 
