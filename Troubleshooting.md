@@ -5,6 +5,7 @@ An interface name that starts with "br-" prefix is ignored.
 ### 2. Speedify installer issues
 - Wait around a minute on fresh start or after plugging in single WAN to synchronize date/time
 - Use the best quality WAN during installation
+- Reboot after first boot
 
 ### 3. Malfunctioning Speedify Web UI after upgrade.
 Clear browser cache after upgrading Speedify. **No longer required in version 0.99.6 and higher**.  
