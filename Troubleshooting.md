@@ -25,3 +25,6 @@ Indicates poor power supply.
 ### 7. Raspberry Pi 4: Unable to connect to "SmoothWAN Setup" SSID
 Setup in close proximity to the Pi, signal is not an indicator to use.  
 Cause: RPi's internal Wi-Fi "ACK-drop" rate is aggressive and not adjustable.
+
+### 8. Slate AX Wi-Fi scan results empty
+Disable existing AP/configurations before scanning.
