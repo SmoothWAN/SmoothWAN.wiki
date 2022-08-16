@@ -20,5 +20,5 @@ Rename interface to start with "br-"
 ### 6. Check downloaded image integrity
 You can use https://emn178.github.io/online-tools/sha256_checksum.html to check the file for errors, the calculated sum is in `sha256.*` file in the Releases section.  
 ### 7. Persistent statistics (graphs) on power cycles
-Visit _Statistics->Setup_ and set _Base Directory_ to `/root/collectd`  
+Visit _Statistics->Setup_ and in _RRDtool output plugin_ set _Storage Directory_ to `/etc/rrd`  
 High endurance or MLC SD card is recommended but not required
