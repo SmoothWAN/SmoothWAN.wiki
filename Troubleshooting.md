@@ -11,20 +11,16 @@ No workarounds yet.
 - Use the best quality WAN during installation
 - Reboot after first boot
 
-### 4. Malfunctioning Speedify Web UI after upgrade.
-Clear browser cache after upgrading Speedify. **No longer required in version 0.99.6 and higher**.  
-Also needed if you are running an always-on display/tablet with Speedify UI.  
-Not clearing/refreshing may disrupt Speedify operation whenever the Web UI is running.  
 
-### 5. Raspberry Pi 4: Restarting on large downloads or livestream test
+### 4. Raspberry Pi 4: Restarting on large downloads or livestream test
 Indicates poor power supply, use the official RPi power supply or a 5.3V adapter and a USB-PD Type-C cable.
 
-### 6. Raspberry Pi 4: Red LED flashing erratically
+### 5. Raspberry Pi 4: Red LED flashing erratically
 Indicates poor power supply.
 
-### 7. Raspberry Pi 4: Unable to connect to "SmoothWAN Setup" SSID
+### 6. Raspberry Pi 4: Unable to connect to "SmoothWAN Setup" SSID
 Setup in close proximity to the Pi, signal is not an indicator to use.  
-Cause: RPi's internal Wi-Fi "ACK-drop" rate is aggressive and not adjustable.
+Cause: RPi's internal Wi-Fi "ACK-drop" interval is very short and not adjustable.
 
-### 8. Slate AX Wi-Fi scan results empty
-Disable existing AP/configurations before scanning.
+### 7. Slate AX Wi-Fi scan results empty
+Disable existing AP/configurations (click `Disable` buttons) before scanning.
