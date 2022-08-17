@@ -5,18 +5,14 @@ Network -> Interfaces -> Devices -> Add device configuration (change _Device Nam
 Network -> Interfaces -> Add new interface   
 <img src="https://user-images.githubusercontent.com/96490382/166711876-88b897a8-4439-4c77-b3eb-0b333be3a869.png" width=500 />  
 Set Firewall zone to RED, and gateway metric to 10 or more.
-
 ### 2. Reduce bufferbloat - Gaming (less bandwidth gain)
 * Set one WAN as "Primary", preferably the landline or the lowest latency, others as "Secondary".    
 * Set transport mode to UDP, and rate limit each to 70% of max speed.  
 Ping (ICMP) is not a good measure, in "Streaming mode" detected flows are optimized and use a different path (redundant - low buffer).  
-### 3. Pi-hole local DNS name resolution
-To use DNS names such as Laptop.lan on LAN network, go to Settings -> DNS -> Tick Use conditional forwarding:
-<img src="https://user-images.githubusercontent.com/96490382/165377711-97d13549-2cb5-4e9e-879a-54bd614f8ecd.png" width=700 />
-### 4. Hide interface from Speedify
+### 3. Hide interface from Speedify
 Rename interface to start with "br-"
-### 5. Check downloaded image integrity
+### 4. Check downloaded image integrity
 You can use https://emn178.github.io/online-tools/sha256_checksum.html to check the file for errors, the calculated sum is in `sha256.*` file in the Releases section.  
-### 6. Persistent statistics (graphs) on power cycles
+### 5. Persistent statistics (graphs) on power cycles
 Visit _Statistics->Setup_ and in _RRDtool output plugin_ set _Storage Directory_ to `/etc/rrd`  
 High endurance or MLC SD card is recommended but not required
