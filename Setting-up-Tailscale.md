@@ -2,7 +2,7 @@
 ## Setup after installing Speedify or setting up a WAN
 <img src="https://github.com/TalalMash/smoothwan-feeds/raw/main/luci-app-tailscaleconf/root/www/luci-static/resources/view/tailscaleconf/1.png"/>  
 
-Log result should be similiar to:  
+Log result should be similar to:  
 <img src="https://user-images.githubusercontent.com/96490382/156564555-812292a4-2932-47f4-b2bb-10f652cd2e01.png"/>  
 Visit: http://172.17.17.2:8088/ to login/signup to Tailscale.  
   
