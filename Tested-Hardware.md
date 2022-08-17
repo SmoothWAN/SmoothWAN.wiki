@@ -1,4 +1,7 @@
-_Note: Submit a PR or discussion post to add fully tested hardware for 1 month or more followed by your username._
+_Note: Submit a PR or discussion post to add fully tested hardware (optionally: for 2 months or more) followed by your username._
+
+### USB Hubs
+* Waveshare USB 3.2 Gen1 And Gigabit Ethernet HUB HAT by @nickpoorman (longterm test unconfirmed)
 
 ### USB Ethernet Adapter
 * Kensington K33981WW
@@ -10,8 +13,8 @@ _Note: Submit a PR or discussion post to add fully tested hardware for 1 month o
 * Using USB 2.0 hubs
 
 ### Mobile Hotspot
-* Verizon 8800L by @chalk4#0933
-* AT&T Nighthawk M6 Pro by @chalk4#0933
+* Verizon 8800L by @chalk4#0933 (longterm test unconfirmed)
+* AT&T Nighthawk M6 Pro by @chalk4#0933 (longterm test unconfirmed)
 
 ### Power Supply
 * Samsung Type-C chargers (most models no-load = 5.2V)
@@ -26,7 +29,7 @@ _Note: Submit a PR or discussion post to add fully tested hardware for 1 month o
 ### SD card
 * SanDisk Ultra SDSQUNS-032G-GN3MN 32GB
 * SanDisk Industrial MLC MicroSD SDHC UHS-I Class 10
-* SanDisk 32GB High Endurance Video
+* SanDisk 32GB High Endurance Video (longterm test unconfirmed)
 
 ## Notes:
 * Android USB tethering is limited to ~150-250 Mbit due to networking emulation and adds 20% of CPU load. 
