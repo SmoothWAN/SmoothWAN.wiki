@@ -1,6 +1,7 @@
 ### Tutorials
 [Raspberry Pi 4 SDcard preperation](https://github.com/TalalMash/SmoothWAN/wiki/Prepare-the-SD-card-for-the-Raspberry-Pi-4---Pi-400)  
 [USB Wi-Fi Adapters in Client Mode](https://github.com/TalalMash/SmoothWAN/wiki/USB-WiFi-Adapters-in-Client-Mode)  
+[Advanced: Setup using MACVLAN](https://github.com/TalalMash/SmoothWAN/wiki/Advanced:-Setup-using-MACVLAN)  
 [Troubleshooting](https://github.com/TalalMash/SmoothWAN/wiki/Troubleshooting)  
 
 **Extras:**  
