@@ -4,9 +4,9 @@ _**Quick build:**_
 - For OLED dashboard, build "ssd" from https://github.com/TalalMash/SSD1306_OLED_json or use the bundled executable/
 - Run "sh build.sh"
 - Images will be located in bin/
-- Note: 
- 1- For compiling SmoothWAN packages, compile smoothwan-feeds with OpenWRT build system. Pre-compiled packages are included for easy customization, quick builds and imagebuilder-only setup.  
- 2- GL.iNet builds are full-builds and require comprehensive setup. More at: https://github.com/gl-inet/gl-infra-builder
+- Note:   
+ 1- For compiling SmoothWAN packages, compile smoothwan-feeds with OpenWRT build system. Pre-compiled packages are included for easy customization, quick builds and imagebuilder-only setup.<br>
+ 2- GL.iNet builds are full-builds and require comprehensive setup. More at: https://github.com/gl-inet/gl-infra-builder  
 
 
 ***
