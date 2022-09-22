@@ -24,3 +24,7 @@ Cause: RPi's internal Wi-Fi "ACK-drop" interval is very short and not adjustable
 
 ### 7. Slate AX Wi-Fi scan results empty
 Disable existing AP/configurations (click `Disable` buttons) before scanning.
+
+### 8. Internet connectivity issue on PC/x86 build
+Depending on the hardware and how interfaces are brought up, OpenWRT may create a default WAN interface on first boot as `WAN` and `WAN_6`.
+Delete these interfaces in _Network -> Interfaces_ and restart. (Fixed in next release)
