@@ -4,13 +4,15 @@ An interface name that starts with "br-" prefix is ignored.
 
 ### 2. Speedify bypass (domain based) not working with PPPoE interfaces
 Speedify seems to use the gateway of each WAN as the DNS resolve for bypass, this issue is common with PPPoE and providers offering alternate DNS servers   
-No workarounds yet.
+No workarounds yet.  
+Use VPN Policy Based Routing in the meantime.
 
 ### 3. Speedify installer issues
+Possible remedies:
 - Wait around a minute on fresh start or after plugging in single WAN to synchronize date/time
 - Use the best quality WAN during installation
 - Reboot after first boot
-
+- Submit an issue.
 
 ### 4. Raspberry Pi 4: Restarting on large downloads or livestream test
 Indicates poor power supply, use the official RPi power supply or a 5.3V adapter and a USB-PD Type-C cable.
