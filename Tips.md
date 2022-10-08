@@ -5,7 +5,7 @@
 1. Select `Queue Discipline` tab and set discipline/script to `cake/piece-of-cake`
 1. Toggle the two `Show and Use Advanced Configuration.` to reveal `Advanced option string to pass to the ingress queueing` & `...egress queueing`
 1. In ingress textbox add `diffserv4 nat dual-dsthost ingress` & in egress: `diffserv4 nat dual-srchost ack-filter`
-1. Save & Apply, changes are effective immediatly.
+1. _Save & Apply_, changes are effective immediately.
 
 ### 2. VLAN setup
 Assuming ISP modem is plugged at trunk #1 on the managed switch:  
