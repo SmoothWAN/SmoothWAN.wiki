@@ -15,10 +15,11 @@ Possible remedies:
 - Submit an issue.
 
 ### 4. Raspberry Pi 4: Restarting on large downloads or livestream test
-Indicates poor power supply, use the official RPi power supply or a 5.3V adapter and a USB-PD Type-C cable.
+Indicates poor power supply, use the official RPi power supply or a 5.3V adapter and a USB-PD Type-C cable.*
 
 ### 5. Raspberry Pi 4: Red LED flashing erratically
-Indicates poor power supply.
+Indicates poor power supply.*
+* You can reduce power consumption as well as performance (80-100Mbit) by editing `config.txt` in SD and adding `arm_freq=1000` at the end of the file.
 
 ### 6. Raspberry Pi 4: Unable to connect to "SmoothWAN Setup" SSID
 Setup in close proximity to the Pi, signal is not an indicator to use.  
