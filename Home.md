@@ -1,8 +1,9 @@
 ### Tutorials
+[Troubleshooting](https://github.com/TalalMash/SmoothWAN/wiki/Troubleshooting)  
 [Raspberry Pi 4 SDcard preperation](https://github.com/TalalMash/SmoothWAN/wiki/Prepare-the-SD-card-for-the-Raspberry-Pi-4)  
 [USB Wi-Fi Adapters in Client Mode](https://github.com/TalalMash/SmoothWAN/wiki/USB-WiFi-Adapters-in-Client-Mode)  
 [Use multiple WANs with a switch (MACVLAN)](https://github.com/TalalMash/SmoothWAN/wiki/Advanced:-Setup-using-MACVLAN)  
-[Troubleshooting](https://github.com/TalalMash/SmoothWAN/wiki/Troubleshooting)  
+[Bypass a client to a WAN or for P2P torrent activity](https://github.com/TalalMash/SmoothWAN/discussions/76)  
 
 **Extras:**  
 [Tested Hardware](https://github.com/TalalMash/SmoothWAN/wiki/Tested-Hardware)  
