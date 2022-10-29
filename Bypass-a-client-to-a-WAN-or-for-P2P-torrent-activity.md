@@ -2,7 +2,8 @@
 2. Head over to _VPN -> VPN Policy Routing_
 3. Click _Enable_ and _Start_
 4. In Policies add your client IP in the `Local Addresses / devices` field and add your LAN subnet in the `Remote addresses / domains` **with a** `!` **prefix**, and choose your WAN:
-![image](https://user-images.githubusercontent.com/96490382/198855740-605eca9a-f209-45d6-a585-99750d8cbbd1.png)
+![image](https://user-images.githubusercontent.com/96490382/198855901-73a913ab-74a0-40eb-8033-43b75189ebc3.png)
+Ignore the red dialog warning
 5. Click Save & Apply, reconnect Speedify to clear P2P detection (toggle power switch), and reconnect your client to obtain the static IP.
 
 Note:
