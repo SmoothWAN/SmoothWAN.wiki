@@ -3,7 +3,7 @@
 3. Click _Enable_ and _Start_
 4. In Policies add your client IP in the `Local Addresses / devices` field and add your LAN subnet in the `Remote addresses / domains` **with a** `!` **prefix**, and choose your WAN:
 ![image](https://user-images.githubusercontent.com/96490382/198855740-605eca9a-f209-45d6-a585-99750d8cbbd1.png)
-5. Click Save & Apply, reconnect Speedify to clear P2P detection (toggle power switch), all done!
+5. Click Save & Apply, reconnect Speedify to clear P2P detection (toggle power switch), and reconnect your client to obtain the static IP.
 
 Note:
 This can also be used to bypass devices/ports to a specific WAN.
