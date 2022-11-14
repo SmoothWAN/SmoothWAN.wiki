@@ -25,3 +25,5 @@ You can use https://emn178.github.io/online-tools/sha256_checksum.html to check 
 ### 6. Persistent statistics (graphs) on power cycles
 Visit _Statistics->Setup_ and in _RRDtool output plugin_ set _Storage Directory_ to `/etc/rrd`  
 High endurance or MLC SD card is recommended but not required
+### 7. Wiregurad over Speedify
+See discussion [#79](https://github.com/TalalMash/SmoothWAN/discussions/79#discussioncomment-4131043).
